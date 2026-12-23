@@ -6,6 +6,12 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.5.0
+
+Under **Opsætning → Profiler → Døgnfarver** kan du vælge **Klar himmel**, **Let overskyet** eller **Gylden solnedgang**. Paletterne bevarer lysstyrke og tidsindstillinger. Vælg **Oprindelige farver** for at vende tilbage.
+
+Træk et punkt vandret for at ændre tidspunktet og lodret for at ændre lysstyrken. Brug venstre og højre pil til minuttrin. Hold Ctrl nede under et vandret træk for at skubbe nabopunkter med. **Nulstil tider** gendanner de oprindelige halve timer.
+
 ## Nyt i 2.4.0
 
 Vælg sprog øverst i hovedvinduet. Engelsk er standard. Dansk, tysk, fransk, svensk, nederlandsk og flamsk (Belgien) kan vælges. Under **Lamper** ligger fravalgte enheder nederst i **Ikke i brug**.
