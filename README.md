@@ -6,6 +6,10 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.12.0
+
+Under **Opsætning → Lyd → Torden** kan du vælge **Chance pr. regnbyge** fra 0 til 100 %. Standardværdien er 30 %. RocLight trækker lod én gang pr. sammenhængende regnbyge. Dag- og natvalget gælder stadig. Vejrtypen Tordenvejr er uafhængig af denne procent.
+
 ## Nyt i 2.11.0
 
 Under **Opsætning → Lyd** har alle fem lyde hver sit felt til **Ton ind** og **Ton ud**. Vælg 0–300 virkelige sekunder. 0 slår toningen fra. For fuglesang og fårekyllinger begynder udtoningen ved det valgte stoptidspunkt.
