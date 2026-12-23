@@ -6,6 +6,12 @@ RocLight lader lys, vejr og lyd følge Rocrail, computerens ur eller et selvstæ
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.20.0
+
+Tryk på **ESP32** i hovedvinduet for at åbne den virtuelle by. Prøv **Test på 60 s** i simulatoren for at se et døgn på skærmen uden at ændre hoveduret eller styre fysiske lamper. Hovedprogrammet kan fortsætte sin normale drift.
+
+Klik på et vindue eller en af de 16 udgange pr. modul. Vælg bygningstype, effekt, lysstyrke, tidsrum, chance og tidsvariation. Samme bygningsnavn og type samler flere rum i én bygning. Opret flere moduler og gem dem lokalt. Enkelte effekter flimrer. Simulatoren viser lysenes adfærd. Der er endnu ingen firmware eller fysisk ESP32-forbindelse.
+
 ## Nyt i 2.19.0
 
 Vælg **Opsætning → Ur**. Rocrail er fortsat standard. Computerens ur følger Windows. Det selvstændige modelur har startdato, starttid og hastighed fra 1× til 600×. Ved 60× tager et modeldøgn 24 minutter. Under grafen kan du sætte uret på pause, fortsætte eller starte forfra med ↺. Ved normal lukning gemmes modeltiden og pausetilstanden.
