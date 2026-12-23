@@ -6,6 +6,12 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.11.0
+
+Under **Opsætning → Lyd** har alle fem lyde hver sit felt til **Ton ind** og **Ton ud**. Vælg 0–300 virkelige sekunder. 0 slår toningen fra. For fuglesang og fårekyllinger begynder udtoningen ved det valgte stoptidspunkt.
+
+**Tillad også lyn og torden i regnvejr** er slået til som standard under Torden. Dag- og natvalget gælder også i regnvejr. Tordenlyd og fysiske lysglimt på Hue kræver fortsat, at du har aktiveret dem.
+
 ## Nyt i 2.10.0
 
 Under **Opsætning → Lyd** kan du vælge start og stop for fuglesang i minutter før eller efter solopgang og for fårekyllinger i minutter før eller efter solnedgang. Klokkeslættene følger den aktive døgnprofil. **(+1)** viser, at lyden stopper næste dag. De tidligere tider er bevaret som standard.
