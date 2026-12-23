@@ -6,11 +6,17 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
-## Nyt i 2.6.0
+## Nyt i 2.7.0
+
+**Ét lyn, én tilfældig pære.** Hvert glimt bruger én af de valgte dagslamper, der er online. Natlamper blinker ikke. Den normale døgnbelysning kan stadig bruge en gruppe.
+
+**Vejr → Torden** giver stereolyd via Windows’ standardudgang. Prøv **Test lyd nu** ved lav lydstyrke. Aktivér lyden og gem. Lynknappen og testen på 60 sekunder spiller derefter torden med den valgte afstandsforsinkelse, også ved skærmtest. Ved 2 km er forsinkelsen ca. 5,8 virkelige sekunder. Lyd er som standard deaktiveret.
+
+## Vejrsimulering
 
 Vælg **Vejr** på hovedskærmen for solskin, let skyet, overskyet, regn, tordenvejr eller tåge. **Automatisk** bruger indstillelige sandsynligheder og perioder i modelminutter. Kurven viser lyset med vejrets påvirkning. **Fra** viser den originale profil.
 
-Lyn på Hue er som standard slået fra. Knappen **⚡ Skærm** viser ét glimt i landskabet. **⚡ Hue** udløser et fysisk glimt på dagslamperne. Under tordenvejr kommer lyn automatisk. Ved en præcist matchende Hue-gruppe lyner dagslamperne sammen. Ellers lyner én valgt dagslampe. Nedtællingen viser forsinkelsen til et fremtidigt tordensignal. Der afspilles endnu ingen lyd.
+Lyn på Hue er som standard slået fra. Knappen **⚡ Skærm** viser ét glimt i landskabet. **⚡ Hue** udløser et fysisk glimt på dagslamperne. Under tordenvejr kommer lyn automatisk. Hvert lyn vælger en enkelt dagslampe. Nedtællingen viser tiden til torden.
 
 ## Nyt i 2.5.0
 
