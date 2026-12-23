@@ -6,6 +6,10 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.13.0
+
+Vælg **Vejr → Regnbyger** for gentagne byger eller **Automatisk** for skiftende vejr. Indstil korteste og længste regnbyge i minutter på Rocrail-uret. Standardintervallet er 10–60 minutter. Ens værdier giver en fast varighed. Undervejs viser himlen, hvor mange modelminutter der er tilbage. Vælg **Regn** for vedvarende regn.
+
 ## Nyt i 2.12.0
 
 Under **Opsætning → Lyd → Torden** kan du vælge **Chance pr. regnbyge** fra 0 til 100 %. Standardværdien er 30 %. RocLight trækker lod én gang pr. sammenhængende regnbyge. Dag- og natvalget gælder stadig. Vejrtypen Tordenvejr er uafhængig af denne procent.
