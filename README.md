@@ -15,7 +15,9 @@ Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak de
 
 ## Opdateringer
 
-Fra version 2.2.0 tjekker RocLight GitHub ved opstart. Klik på versionsknappen for at tjekke igen eller hente en nyere udgave. RocLight kontrollerer opdateringsoplysningernes digitale signatur og ZIP-filens SHA-256. Luk programmet, pak den nye fil ud, og start den nye RocLight.exe.
+**Fra 2.3.0** spørger RocLight ved opstart, når en ny udgave er tilgængelig. Vælg **Ja** for at hente og installere den og genstarte automatisk. RocLight kontrollerer opdateringsoplysningernes digitale signatur og pakkens SHA-256. Indstillingerne bevares, og aktiv lysstyring genoptages. Vælg **Nej** for at fortsætte som før. Du kan vælge opdateringen senere via knappen under døgnkurven.
+
+Brug en mappe med skriveadgang, og behold navnet **RocLight.exe**. Hvis du har **2.2.0 eller ældre**, skal du én gang hente ZIP-filen, lukke programmet, pakke filen ud i en ny mappe og starte den nye RocLight.exe.
 
 Indstillinger og Hue-adgangsnøgle bliver på pc'en. GitHub modtager en almindelig webforespørgsel med RocLight-versionen. Rocrail og Hue kan fortsætte lokalt uden internet.
 
