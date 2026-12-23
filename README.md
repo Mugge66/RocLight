@@ -6,6 +6,12 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.4.0
+
+Vælg sprog øverst i hovedvinduet. Engelsk er standard. Dansk, tysk, fransk, svensk, nederlandsk og flamsk (Belgien) kan vælges. Under **Lamper** ligger fravalgte enheder nederst i **Ikke i brug**.
+
+Åbn **Settings → Profiles** eller **Opsætning → Profiler**. Vælg Naturligt dagslys, Nordisk sommer, Vinterlys eller Gylden aften. Justér farve og lysstyrke for hver halve time. Vælg mellem lineær overgang, blød kurve, langsom start, langsom afslutning og direkte trin. Gem for at anvende ændringerne. Rocrails egen fil ændres ikke.
+
 ## Kom i gang
 
 1. Åbn **Opsætning → Rocrail**. Angiv Rocrail-server og port. Standard er 127.0.0.1 og 8051. Brug standardkurven eller vælg en XML-fil med en farvetabel på 48 punkter.
