@@ -1,10 +1,16 @@
 # RocLight til Windows
 
-RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lysstyrke på en graf, vælg separate dag- og natlamper, og afspil hele døgnet på 60 sekunder.
+RocLight lader lys, vejr og lyd følge Rocrail, computerens ur eller et selvstændigt modelur. Se døgnets farver og lysstyrke på en graf, vælg separate dag- og natlamper, og afspil hele døgnet på 60 sekunder.
 
 **[Hent den nyeste udgave til Windows x64](https://github.com/Mugge66/RocLight/releases/latest)**
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
+
+## Nyt i 2.19.0
+
+Vælg **Opsætning → Ur**. Rocrail er fortsat standard. Computerens ur følger Windows. Det selvstændige modelur har startdato, starttid og hastighed fra 1× til 600×. Ved 60× tager et modeldøgn 24 minutter. Under grafen kan du sætte uret på pause, fortsætte eller starte forfra med ↺. Ved normal lukning gemmes modeltiden og pausetilstanden.
+
+Begge lokale ure fungerer uden Rocrail. Vil du kun bruge vejr og lyd, kan du markere **Kør lyd og vejr uden Hue**, vælge lyde under **Lyd**, gemme og trykke **Start styring**.
 
 ## Nyt i 2.18.0
 
@@ -84,7 +90,7 @@ Vælg sprog øverst i hovedvinduet. Engelsk er standard. Dansk, tysk, fransk, sv
 
 ## Kom i gang
 
-1. Åbn **Opsætning → Rocrail**. Angiv Rocrail-server og port. Standard er 127.0.0.1 og 8051. Brug standardkurven eller vælg en XML-fil med en farvetabel på 48 punkter.
+1. Åbn **Opsætning → Ur**. Ved valg af Rocrail angives server og port. Standard er 127.0.0.1 og 8051. Brug standardkurven eller vælg en XML-fil med en farvetabel på 48 punkter.
 2. Vælg **Hue Bridge**. Indtast bridgens lokale IPv4-adresse. Tryk på den store knap på bridgen og vælg **Par med Hue Bridge** inden 30 sekunder. Programmet henter selv adgangsnøglen.
 3. Vælg **Lamper** og tildel hver farvelampe Dag, Nat eller Fra. Gem opsætningen. Slå anden automatisk styring af de samme lamper fra.
 4. Start modeluret og vælg **Start styring**. Når testknappen viser Hue, følger lamperne testen. Viser den Skærm, ændrer testen kun grafikken.
