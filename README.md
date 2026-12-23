@@ -6,6 +6,12 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.8.0
+
+Under **Opsætning → Lyd** kan du aktivere regn, vind, fuglesang, fårekyllinger og torden hver for sig. Brug **Test lyd nu** og justér lydstyrken. Vælg én lokal WAV- eller MP3-fil pr. lyd, eller brug de indbyggede lyde. Lad egne filer ligge på den valgte placering.
+
+Gem og prøv testen på 60 sekunder eller start styring med Rocrails ur. Regn og vind følger nedbøren. Fuglene synger fra 30 minutter før solopgang til tre timer efter. Fårekyllingerne begynder ved solnedgang og fortsætter i fire modeltimer. Regnen dæmper begge. Afstanden til lynet vælges fortsat under **Vejr**.
+
 ## Nyt i 2.7.0
 
 **Ét lyn, én tilfældig pære.** Hvert glimt bruger én af de valgte dagslamper, der er online. Natlamper blinker ikke. Den normale døgnbelysning kan stadig bruge en gruppe.
