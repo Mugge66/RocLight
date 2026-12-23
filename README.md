@@ -6,6 +6,10 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.17.0
+
+Under **Vejr → Regnbyger → Regn på valgte ugedage** kan du vælge mindste og største antal byger pr. dag. RocLight bruger først dagens regnchance. På regndage fordeles et tilfældigt antal byger i det valgte tidsrum med mindst ét modelminuts tørvejr mellem dem. Vælg fx 1–3 mandag og 2–4 lørdag. Ens tal giver et fast antal. Eksisterende planer beholder én byge pr. regndag.
+
 ## Nyt i 2.16.0
 
 Vælg **Vejr → Regnbyger → Regn på valgte ugedage**. Brug skyderne til at vælge chancen for én byge på hver markeret ugedag, fx 30 % mandag og 65 % lørdag. Standardværdien er 100 %. Resultatet er det samme for den enkelte modeldato efter genstart. Hele bygen ligger inden for dagens tidsrum. Chancen for torden under en byge indstilles separat under Lyd.
