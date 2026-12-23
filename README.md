@@ -6,6 +6,12 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.6.0
+
+Vælg **Vejr** på hovedskærmen for solskin, let skyet, overskyet, regn, tordenvejr eller tåge. **Automatisk** bruger indstillelige sandsynligheder og perioder i modelminutter. Kurven viser lyset med vejrets påvirkning. **Fra** viser den originale profil.
+
+Lyn på Hue er som standard slået fra. Knappen **⚡ Skærm** viser ét glimt i landskabet. **⚡ Hue** udløser et fysisk glimt på dagslamperne. Under tordenvejr kommer lyn automatisk. Ved en præcist matchende Hue-gruppe lyner dagslamperne sammen. Ellers lyner én valgt dagslampe. Nedtællingen viser forsinkelsen til et fremtidigt tordensignal. Der afspilles endnu ingen lyd.
+
 ## Nyt i 2.5.0
 
 Under **Opsætning → Profiler → Døgnfarver** kan du vælge **Klar himmel**, **Let overskyet** eller **Gylden solnedgang**. Paletterne bevarer lysstyrke og tidsindstillinger. Vælg **Oprindelige farver** for at vende tilbage.
