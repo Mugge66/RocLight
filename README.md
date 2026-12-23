@@ -6,11 +6,11 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
-## Nyt i 2.9.0
+## Nyt i 2.9.1
 
 Under **Opsætning → Lyd → Torden** kan du vælge klassisk torden, fjern rumlen, skarpt knald, dobbelt brag eller rullende torden. **Tilfældig ved hvert lyn** vælger mellem de fem indbyggede lyde. Du kan også vælge din egen lydfil.
 
-Vælg lyd kun om dagen, kun om natten eller både dag og nat. Profilens solopgang og solnedgang afgrænser dagen. Modeltiden ved lynet afgør, om tordenen høres efter forsinkelsen. Lynene fortsætter uanset lydvalget. **Test lyd nu** virker hele døgnet.
+Vælg **lyn og torden** kun om dagen, kun om natten eller både dag og nat. Profilens solopgang og solnedgang afgrænser dagen. Valget gælder automatiske lyn, lynknappen og testen på 60 sekunder, både på skærmen og på Hue-pærerne. **Test lyd nu** virker hele døgnet.
 
 ## Nyt i 2.8.0
 
