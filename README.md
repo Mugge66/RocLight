@@ -6,6 +6,12 @@ RocLight lader Philips Hue følge modeluret i Rocrail. Se døgnets farver og lys
 
 Vælg ZIP-filen med navnet **RocLight-…-Windows-x64.zip** under Assets. Pak den ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
+## Nyt i 2.18.0
+
+Under **Opsætning → Lydudgang** kan du vælge Windows-standard, computerens højttalere, et USB-lydkort eller en Bluetooth-højttaler tilsluttet i Windows. Vælg **Opdatér liste** efter tilslutning. Prøv **Test venstre** og **Test højre** ved lav lydstyrke. RocLight ændrer ikke Windows’ standardudgang.
+
+Alle fem lyde har egen udgang, placering og bevægelse. Brug **Bevæg vind, fugle og torden** til en hurtig stereotest, og vælg derefter **Test lyd nu** ved en lyd. Husk **Gem**. Flere lydkort kan bruges til forskellige områder. Bluetooth kan give forsinkelse, og separate lydkort er ikke synkroniserede. Brug stereo for at høre bevægelsen.
+
 ## Nyt i 2.17.0
 
 Under **Vejr → Regnbyger → Regn på valgte ugedage** kan du vælge mindste og største antal byger pr. dag. RocLight bruger først dagens regnchance. På regndage fordeles et tilfældigt antal byger i det valgte tidsrum med mindst ét modelminuts tørvejr mellem dem. Vælg fx 1–3 mandag og 2–4 lørdag. Ens tal giver et fast antal. Eksisterende planer beholder én byge pr. regndag.
