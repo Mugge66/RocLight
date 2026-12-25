@@ -1,39 +1,39 @@
 <!doctype html>
-<html lang="da"><head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RocLight · Lys, lyd og køreplaner til din modeljernbane</title>
-<meta name="description" content="Hent RocLight til Windows. Lad modeluret styre dagslys, regn, torden og byens lys. Planlæg tog og vis afgange med Rocrail.">
+<title>RocLight · Lighting, sound and timetables for model railways</title>
+<meta name="description" content="Watch the sunrise, hear rain on the platform and see windows light up at dusk. RocLight follows your model clock with or without Rocrail.">
 <meta name="theme-color" content="#091422">
-<link rel="stylesheet" href="style.css"><script defer src="help.js"></script><script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=2"><script defer src="help.js"></script><script defer src="lang.js"></script><script defer src="site.js?v=2"></script>
 </head><body>
-<header><nav><a class="brand" href="#top"><i></i>RocLight</a><a href="#funktioner">Funktioner</a><a href="#start">Installation</a><a href="#guide">Vejledning</a><a href="#pico">Pico W</a><a href="#historik">Versioner</a></nav></header>
+<header><nav><a class="brand" href="#top"><i></i>RocLight</a><a href="#funktioner"><span data-word="features">Features</span></a><a href="#start"><span data-word="install">Installation</span></a><a href="#guide"><span data-word="guide">User guide</span></a><a href="#pico">Pico W</a><a href="#historik"><span data-word="versions">Versions</span></a><label class="locale"><span data-word="language">Language</span> <select id="lang"><option value="0">English</option><option value="1">Deutsch</option><option value="2">Français</option><option value="3">Dansk</option><option value="4">Svenska</option><option value="5">Nederlands</option><option value="6">Vlaams (BE)</option></select></label></nav></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div class="lead">
-<small>Modeljernbane &nbsp; / &nbsp; Windows x64</small>
-<h1>Et helt døgn på<br><em>din modelbane</em></h1>
-<p>Se solen stå op, hør regnen ramme perronen, og lad byens vinduer lyse op i skumringen. RocLight følger dit modelur med eller uden Rocrail.</p>
-<a class="cta" href="https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Windows-x64.zip"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Hent RocLight til Windows</a>
-<div class="note">Seneste udgave · ZIP · <a href="#start">Sådan installerer du</a></div>
+<small><span data-word="rail">Model railways</span> &nbsp; / &nbsp; Windows x64</small>
+<h1><span data-word="headline">A full day on</span><br><em><span data-word="accent">your railway</span></em></h1>
+<p><span data-word="intro">Watch the sunrise, hear rain on the platform and see windows light up at dusk. RocLight follows your model clock with or without Rocrail.</span></p>
+<a class="cta" href="https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Windows-x64.zip"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg><span data-word="download">Download RocLight for Windows</span></a>
+<div class="note"><span data-word="latest">Latest release</span> · ZIP · <a href="#start"><span data-word="how">How to install</span></a></div>
 </div></div></section>
-<section class="wrap block" id="funktioner"><small>Se programmet</small><h2>Fra morgenlys til sidste tog</h2>
+<section class="wrap block" id="funktioner"><small><span data-word="tour">Explore RocLight</span></small><h2><span data-word="from">From first light to the last train</span></h2>
 <div class="gallery"><div class="choices">
-<button data-photo="RocLight" aria-pressed="true"><b>Lys, vejr og lyd</b>Træk i døgnkurven, og afspil en hel dag på 60 sekunder. Kombinér Philips Hue med fuglesang, regn, lyn og torden.</button>
-<button data-photo="ESP32" aria-pressed="false"><b>En by med liv i vinduerne</b>Vælg, hvornår køkkenet, butikken og gadelamperne tænder. Prøv 16 udgange på skærmen, før du tilslutter en Pico W.</button>
-<button data-photo="station" aria-pressed="false"><b>Køreplaner og stationstavler</b>Planlæg myldretid og forsinkelser. Se tog, afgangstider og spor på en virtuel tavle med data fra Rocrail.</button>
-</div><a id="zoom" href="RocLight.png" target="_blank" rel="noopener"><img id="photo" src="RocLight.png" alt="Døgnkurve og regn i RocLight"><span>Åbn skærmbilledet i fuld størrelse ↗</span></a></div></section>
-<section class="band" id="start"><div class="wrap block"><small>Installation</small><h2>Kom i gang på Windows</h2><ol class="steps"><li><b>Hent ZIP-filen</b>Brug <a href="https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Windows-x64.zip">downloadknappen</a>. Du behøver ingen GitHub-konto. .NET følger med.</li><li><b>Pak filerne ud</b>Højreklik på ZIP-filen, vælg Udpak alle, og vælg en ny mappe, som du kan skrive i.</li><li><b>Åbn RocLight.exe</b>Vælg Dansk øverst. Tryk F1 for hjælp. Prøv modeluret under Opsætning → Ur, og vælg Kør lyd og vejr uden Hue.</li></ol>
-<p>RocLight søger efter opdateringer ved opstart. Svarer du ja, installerer programmet opdateringen og genstarter med dine indstillinger.</p>
-<details><summary>Viser Windows en advarsel?</summary>Programmet er ikke Authenticode-signeret, så Windows kan vise en ukendt udgiver. Kontrollér, at filen kommer fra <a href="https://github.com/Mugge66/RocLight/releases/latest">Mugge66/RocLight på GitHub</a>. Hvis du er i tvivl, så lad være med at åbne filen.</details></div></section>
-<section class="wrap block" id="guide"><small>16 emner · 7 sprogvalg</small><div class="row"><h2>Brugervejledning</h2>
-<label>Language &nbsp;<select id="lang"><option value="3">Dansk</option><option value="0">English</option><option value="1">Deutsch</option><option value="2">Français</option><option value="4">Svenska</option><option value="5">Nederlands</option><option value="6">Vlaams (BE)</option></select></label></div>
-<div id="book"></div><noscript>Slå JavaScript til for at åbne emnerne, eller brug F1 i RocLight.</noscript></section>
-<section id="pico" class="band"><div class="wrap block"><small>Hardware · Pico W</small><h2>Test 16 lys med Freenove</h2>
-<p>Her ser du testopstillingen med kortets egne lysdioder. Du skal bruge en Raspberry Pi Pico W med RocPico-firmware. Firmwaren følger ikke med Windows-pakken. Uden firmware kan du bruge den virtuelle by på skærmen.</p>
-<div class="wires"><div><b>01 &nbsp; USB til første test</b><div class="diagram"><span>Windows<br>RocLight</span><strong>USB-data</strong><span>Pico W<br>Freenove</span></div>
-<ol><li>Tag strømmen fra, og frakobl alle eksterne ledninger, relæer og 12 V. Sæt Pico W i soklen med USB-stikket ved USB-markeringen. Kontrollér, at GP0 flugter med GP0.</li><li>Forbind pc og Pico W med et USB-datakabel. Vælg ESP32 / Pico W → COM-port → Forbind.</li><li>Vælg Test udgang 1–16, og følg lysdioderne på kortet. Der skal ikke monteres ekstra ledninger til dem.</li></ol></div>
-<div><b>02 &nbsp; Udgang → lysdiode</b><div id="pins"></div><p>Nummeret til venstre i hvert felt er udgangen i RocLight. GP er navnet på kortet, ikke benets fysiske nummer.</p><a href="https://datasheets.raspberrypi.com/picow/PicoW-A4-Pinout.pdf">Raspberry Pis diagram over benene ↗</a></div></div>
-<p class="warn">Brug kun USB og de indbyggede lysdioder i denne test. Tilslut aldrig 12 V direkte til Pico W. Ekstern belysning kræver en separat, egnet driver.</p></div></section>
-<section class="wrap block" id="historik"><small>Udgivelser</small><h2>Versionshistorik</h2>
-<div id="history"><a href="https://github.com/Mugge66/RocLight/releases/tag/v2.31.0">v2.31.0</a> · F1-hjælp, nye menuer og oversatte tips.</div>
-<p><a href="https://github.com/Mugge66/RocLight/releases">Se alle udgivelser på GitHub ↗</a></p></section>
+<button data-photo="RocLight" aria-pressed="true"><b><span data-word="light">Lighting, weather and sound</span></b><span data-word="curve">Drag points on the light curve and play a whole day in 60 seconds. Combine Philips Hue with birdsong, rain, lightning and thunder.</span></button>
+<button data-photo="ESP32" aria-pressed="false"><b><span data-word="town">A town that lights up</span></b><span data-word="windows">Choose when the kitchen, shop and street lights turn on. Try 16 outputs on screen before connecting a Pico W.</span></button>
+<button data-photo="station" aria-pressed="false"><b><span data-word="train">Timetables and station boards</span></b><span data-word="times">Plan rush hours and delays. Show trains, departures and platforms on a virtual station board using Rocrail data.</span></button>
+</div><a id="zoom" href="en/RocLight.png" target="_blank" rel="noopener"><img id="photo" src="en/RocLight.png" alt="Lighting, weather and sound"><span><span data-word="zoom">Open full-size screenshot</span> ↗</span></a></div></section>
+<section class="band" id="start"><div class="wrap block"><small><span data-word="install">Installation</span></small><h2><span data-word="start">Get started on Windows</span></h2><ol class="steps"><li><b><a href="https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Windows-x64.zip"><span data-word="zip">Download the ZIP file</span></a></b><span data-word="included">No GitHub account needed. .NET is included.</span></li><li><b><span data-word="extract">Extract the files</span></b><span data-word="folder">Right-click the ZIP file, choose Extract All and select a new folder you can write to.</span></li><li><b><span data-word="open">Open RocLight.exe</span></b><span data-word="first">Choose your language at the top. Press F1 for help.</span></li></ol>
+<p><span data-word="auto">RocLight checks for updates at startup. If you agree, it installs the update and restarts with your settings.</span></p>
+<details><summary><span data-word="warning">Does Windows show a warning?</span></summary><span data-word="unsigned">The app has no Authenticode signature, so Windows may show an unknown publisher. Only open the file if you are sure it came from</span> <a href="https://github.com/Mugge66/RocLight/releases/latest">Mugge66/RocLight</a>.</details></div></section>
+<section class="wrap block" id="guide"><small><span data-word="topics">16 topics · 7 languages</span></small><div class="row"><h2><span data-word="manual">User guide</span></h2>
+</div>
+<div id="book"></div><noscript>Enable JavaScript for language selection and help, or press F1 in RocLight.</noscript></section>
+<section id="pico" class="band"><div class="wrap block"><small><span data-word="hardware">Hardware</span> · Pico W</small><h2><span data-word="led">Test 16 LEDs with Freenove</span></h2>
+<p><span data-word="firmware">This test uses the LEDs on the board. It requires a Raspberry Pi Pico W running RocPico firmware.</span> <span data-word="separate">The firmware is not included in the Windows package. You can try the virtual town without it.</span></p>
+<div class="wires"><div><b>01 &nbsp; <span data-word="usb">First USB test</span></b><div class="diagram"><span>Windows<br>RocLight</span><strong><span data-word="cable">USB data</span></strong><span>Pico W<br>Freenove</span></div>
+<ol><li><span data-word="off">Switch off power and disconnect external wires, relays and the 12 V supply. Insert the Pico W with its USB port at the USB mark. Align GP0 with GP0.</span></li><li><span data-word="connect">Use a USB data cable to connect the Pico W to the PC. Select ESP32 / Pico W → COM port → Connect.</span></li><li><span data-word="test">Select Test outputs 01–16 and watch the LEDs. No extra wiring is needed.</span></li></ol></div>
+<div><b>02 &nbsp; <span data-word="output">Output → LED</span></b><div id="pins"></div><p><span data-word="pin">Each number on the left is a RocLight output. GP is the label on the board, not the physical pin number.</span></p><a href="https://datasheets.raspberrypi.com/picow/PicoW-A4-Pinout.pdf"><span data-word="diagram">Raspberry Pi pinout diagram</span> ↗</a></div></div>
+<p class="warn"><span data-word="safe">Use only USB and the on-board LEDs for this test. Never connect 12 V directly to the Pico W. External lighting needs a suitable separate driver.</span></p></div></section>
+<section class="wrap block" id="historik"><small><span data-word="releases">Releases</span></small><h2><span data-word="history">Version history</span></h2>
+<div id="history"></div>
+<p><a href="https://github.com/Mugge66/RocLight/releases"><span data-word="all">All releases on GitHub</span> ↗</a></p></section>
 </main><footer class="wrap row"><a class="brand" href="#top"><i></i>RocLight</a><a href="https://github.com/Mugge66/RocLight">Mugge66 / GitHub ↗</a></footer></body></html>

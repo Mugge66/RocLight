@@ -9,7 +9,7 @@ function make(parent,tag,text){
 for(const button of document.querySelectorAll("[data-photo]")){
  button.onclick=()=>{
   for(const other of document.querySelectorAll("[data-photo]")) other.setAttribute("aria-pressed",String(other===button));
-  byId("photo").src=byId("zoom").href=button.dataset.photo+".png";
+  byId("photo").src=byId("zoom").href=photoPath(button);
   byId("photo").alt=button.querySelector("b").textContent;
  };
 }
@@ -32,19 +32,45 @@ function guide(){
   panel.open=previous[j]??false;
  });
 }
-byId("lang").onchange=guide;
-guide();
-const notes={"v2.31.0":"Søgbar F1-hjælp, oversatte tips og enklere menuer.","v2.30.0":"Døgnplan, myldretid, forsinkelser og trafikcentral.","v2.26.0":"Ruteguide og køreplaner i Rocrail.","v2.20.0":"Virtuel by med 16 udgange pr. modul.","v2.19.0":"Vælg mellem Rocrail, Windows og et selvstændigt modelur."};
+const codes=["en","de","fr","da","sv","nl","nl-BE"];
+const picker=byId("lang");
+let language=0;
+let releases=Object.keys(words).filter(k=>k.startsWith("v2."));
+function tr(key){return words[key][language]||words[key][5];}
+function photoPath(btn){
+ return (language===3?"":codes[language]+"/")+btn.dataset.photo+".png";
+}
+function translate(){
+ language=Number(picker.value);
+ document.documentElement.lang=codes[language];
+ document.title="RocLight · "+tr("title");
+ document.querySelector('meta[name=description]').content=tr("intro");
+ for(const node of document.querySelectorAll("[data-word]")) node.textContent=tr(node.dataset.word);
+ document.querySelector('[data-photo][aria-pressed=true]').click();
+ guide();
+ historyList(releases);
+}
+const key="roclight-language";
+try{
+ const index=codes.indexOf(localStorage.getItem(key));
+ picker.value=String(Math.max(0,index));
+}catch{picker.value="0";}
+picker.onchange=()=>{
+ translate();
+ try{localStorage.setItem(key,codes[language]);}catch{}
+};
+translate();
 function historyList(tags){
+ releases=tags;
  const list=byId("history");
  list.replaceChildren();
  for(const tag of tags){
   const row=make(list,"div");
   make(row,"a",tag).href="https://github.com/Mugge66/RocLight/releases/tag/"+tag;
-  row.append(notes[tag]||"Åbn udgivelsen på GitHub ↗");
+  row.append(words[tag]?tr(tag):tr("more")+" ↗");
  }
 }
-historyList(Object.keys(notes));
+
 fetch("https://api.github.com/repos/Mugge66/RocLight/releases?per_page=10")
  .then(r=>r.ok?r.json():[])
  .then(rows=>{
