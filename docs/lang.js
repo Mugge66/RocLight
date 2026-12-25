@@ -413,6 +413,7 @@ Object.assign(words,{
   "Visa utgåvan på GitHub",
   "Bekijk de versie op GitHub"
  ],
+ "v2.33.1": ["Automatic connections, background lighting and Wi-Fi history.","Automatische Verbindungen, Hintergrundbetrieb und WLAN-Verlauf.","Connexion automatique, éclairage en arrière-plan et historique Wi-Fi.","Automatisk forbindelse, lys i baggrunden og Wi-Fi-historik.","Automatisk anslutning, bakgrundsbelysning och Wi-Fi-historik.","Automatisch verbinden, verlichting op de achtergrond en wifi-geschiedenis."],
  "v2.32.0": ["Wi-Fi discovery, brightness limits and wireless firmware installation for Pico W v2.","WLAN-Suche, Helligkeitsgrenzen und Firmware per WLAN für Pico W v2.","Recherche Wi-Fi, limites de luminosité et installation sans fil pour Pico W v2.","Wi-Fi-søgning, lysstyrkegrænser og trådløs firmwareinstallation til Pico W v2.","Wi-Fi-sökning, ljusgränser och trådlös installation för Pico W v2.","Wifi-detectie, helderheidslimieten en draadloze installatie voor Pico W v2."],
  "v2.31.0": [
   "Searchable F1 help, translated tips and simpler menus.",
