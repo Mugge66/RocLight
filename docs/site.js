@@ -35,7 +35,7 @@ function guide(){
 const codes=["en","de","fr","da","sv","nl","nl-BE"];
 const picker=byId("lang");
 let language=0;
-let releases=Object.keys(words).filter(k=>k.startsWith("v2."));
+let releases=Object.keys(words).filter(k=>/^v\d+\.\d+\.\d+$/.test(k));
 function tr(key){return words[key][language]||words[key][5];}
 function photoPath(btn){
  return (language===3?"":codes[language]+"/")+btn.dataset.photo+".png";
