@@ -2,9 +2,9 @@
 
 RocLight lader lys, vejr og lyd følge Rocrail, computerens ur eller et selvstændigt modelur. Se døgnets farver og lysstyrke på en graf, vælg separate dag- og natlamper, og afspil hele døgnet på 60 sekunder.
 
-**[Besøg hjemmesiden og læs vejledningen](https://mugge66.github.io/RocLight/)** · **[Hent den nyeste udgave til Windows x64](https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Windows-x64.zip)**
+**[Besøg hjemmesiden og læs vejledningen](https://mugge66.github.io/RocLight/)** · **[Hent den nyeste udgave til Windows x64](https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Setup-x64.msi)**
 
-Pak ZIP-filen ud i en ny mappe, og åbn **RocLight.exe**. Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
+Luk RocLight, åbn MSI-filen, og vælg **Install**. Åbn RocLight fra Start-menuen eller skrivebordet. [Hent alternativt den portable ZIP-fil](https://github.com/Mugge66/RocLight/releases/latest/download/RocLight-Windows-x64.zip). Dansk vejledning findes i **Start-her.txt**. .NET følger med. Programmet er ikke Authenticode-signeret.
 
 Se [alle udgivelser](https://github.com/Mugge66/RocLight/releases). Fra version 2.31.0 åbner F1 vejledningen i RocLight.
 

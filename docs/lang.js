@@ -186,14 +186,7 @@ const words={
   "Kom igång i Windows",
   "Aan de slag met Windows"
  ],
- "zip": [
-  "Download the ZIP file",
-  "ZIP-Datei herunterladen",
-  "Télécharger le fichier ZIP",
-  "Hent ZIP-filen",
-  "Hämta ZIP-filen",
-  "ZIP-bestand downloaden"
- ],
+ "zip": ["Download the MSI","MSI herunterladen","Téléchargez le MSI","Hent MSI-filen","Hämta MSI-filen","Download de MSI"],
  "included": [
   "No GitHub account needed. .NET is included.",
   "Kein GitHub-Konto nötig. .NET ist enthalten.",
@@ -202,30 +195,9 @@ const words={
   "Inget GitHub-konto behövs. .NET ingår.",
   "Geen GitHub-account nodig. .NET is inbegrepen."
  ],
- "extract": [
-  "Extract the files",
-  "Dateien entpacken",
-  "Extraire les fichiers",
-  "Pak filerne ud",
-  "Packa upp filerna",
-  "Bestanden uitpakken"
- ],
- "folder": [
-  "Right-click the ZIP file, choose Extract All and select a new folder you can write to.",
-  "Klicke mit der rechten Maustaste auf die ZIP-Datei, wähle „Alle extrahieren“ und dann einen neuen Ordner mit Schreibzugriff.",
-  "Faites un clic droit sur le fichier ZIP, choisissez « Extraire tout » et sélectionnez un nouveau dossier accessible en écriture.",
-  "Højreklik på ZIP-filen, vælg Udpak alle, og vælg en ny mappe, som du kan skrive i.",
-  "Högerklicka på ZIP-filen, välj Extrahera alla och välj en ny mapp där du kan spara filer.",
-  "Klik met de rechtermuisknop op het ZIP-bestand, kies Alles uitpakken en selecteer een nieuwe map met schrijfrechten."
- ],
- "open": [
-  "Open RocLight.exe",
-  "RocLight.exe öffnen",
-  "Ouvrir RocLight.exe",
-  "Åbn RocLight.exe",
-  "Öppna RocLight.exe",
-  "RocLight.exe openen"
- ],
+ "extract": ["Install RocLight","RocLight installieren","Installez RocLight","Installér RocLight","Installera RocLight","Installeer RocLight"],
+ "folder": ["Close RocLight, open the MSI and select Install.","Schließe RocLight, öffne die MSI-Datei und wähle Install.","Fermez RocLight, ouvrez le MSI et cliquez sur Install.","Luk RocLight, åbn MSI-filen, og vælg Install.","Stäng RocLight, öppna MSI-filen och välj Install.","Sluit RocLight, open het MSI-bestand en kies Install."],
+ "open": ["Open RocLight from Start","RocLight im Startmenü öffnen","Ouvrez RocLight depuis Démarrer","Åbn RocLight fra Start","Öppna RocLight från Start","Open RocLight via Start"],
  "first": [
   "Choose your language at the top. Press F1 for help.",
   "Wähle oben deine Sprache. F1 öffnet die Hilfe.",
@@ -413,6 +385,7 @@ Object.assign(words,{
   "Visa utgåvan på GitHub",
   "Bekijk de versie op GitHub"
  ],
+ "v3.5.0": ["Windows installer, live station boards and individual train rest times in staging yards.","Windows-Installer, Live-Anzeigetafeln und individuelle Wartezeiten im Schattenbahnhof.","Installation Windows, tableaux en direct et temps de pause par train en gare cachée.","Windows-installation, live stationstavler og individuelle pauser i skyggebanegårde.","Windows-installation, stationstavlor i realtid och individuella väntetider på dolda stationer.","Windows-installatie, live stationsborden en individuele wachttijden in schaduwstations."],
  "v3.0.0": ["Read-only Rocrail layout map with live block status, search, zoom and train tracking.","Schreibgeschützter Rocrail-Gleisplan mit Live-Blockstatus, Suche, Zoom und Zugverfolgung.","Plan Rocrail en lecture seule avec état des cantons en direct, recherche, zoom et suivi des trains.","Skrivebeskyttet anlægskort med live blokstatus fra Rocrail, søgning, zoom og togsporing.","Skrivskyddad spårplan med blockstatus i realtid från Rocrail, sökning, zoom och tågspårning.","Alleen-lezen baanplan met actuele blokstatus uit Rocrail, zoekfunctie, zoom en treinvolging."],
  "v2.40.0": ["Automatic backups and restore, system status, seasons and six audio zones.","Automatische Sicherungen und Wiederherstellung, Systemstatus, Jahreszeiten und sechs Audiozonen.","Sauvegardes automatiques et restauration, état du système, saisons et six zones audio.","Automatisk backup og gendannelse, systemstatus, årstider og seks lydzoner.","Automatisk säkerhetskopiering och återställning, systemstatus, årstider och sex ljudzoner.","Automatische back-ups en herstel, systeemstatus, seizoenen en zes audiozones."],
  "v2.33.1": ["Automatic connections, background lighting and Wi-Fi history.","Automatische Verbindungen, Hintergrundbetrieb und WLAN-Verlauf.","Connexion automatique, éclairage en arrière-plan et historique Wi-Fi.","Automatisk forbindelse, lys i baggrunden og Wi-Fi-historik.","Automatisk anslutning, bakgrundsbelysning och Wi-Fi-historik.","Automatisch verbinden, verlichting op de achtergrond en wifi-geschiedenis."],
