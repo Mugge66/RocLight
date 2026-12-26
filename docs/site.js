@@ -42,6 +42,11 @@ function photoPath(btn){
 }
 function translate(){
  language=Number(picker.value);
+ const locale=[["en-US","Privacy","Support & guide"],["de-DE","Datenschutz","Hilfe und Anleitung"],["fr-FR","Confidentialité","Assistance et guide"],["da-DK","Privatlivspolitik","Support og vejledning"],["sv-SE","Integritetspolicy","Support och guide"],["nl-NL","Privacybeleid","Ondersteuning en handleiding"],["nl-BE","Privacybeleid","Hulp en handleiding"]][language];
+ for(const [key,n] of [["privacy",1],["support",2]]){
+  const el=byId(key);if(!el)continue;
+  el.textContent=locale[n];el.href=key+(language?"-"+locale[0]:"")+".html";
+ }
  document.documentElement.lang=codes[language];
  document.title="RocLight · "+tr("title");
  document.querySelector('meta[name=description]').content=tr("intro");
