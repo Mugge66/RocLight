@@ -52,6 +52,15 @@ function translate(){
  document.querySelector('meta[name=description]').content=tr("intro");
  for(const node of document.querySelectorAll("[data-word]")) node.textContent=tr(node.dataset.word);
  document.querySelector('[data-photo][aria-pressed=true]').click();
+ const store=document.querySelector('.downloads[data-store-live="true"] .store-link');
+ if(store){
+  const msi=byId('top').querySelector('.downloads a:first-child');
+  msi.querySelector('span').textContent='GitHub · MSI';
+  msi.setAttribute('aria-label',tr('download')+' (GitHub MSI)');
+  store.setAttribute('aria-label',tr('download')+' (Microsoft Store)');
+  store.href=store.dataset.href;
+  store.hidden=false;
+ }
  guide();
  historyList(releases);
 }
