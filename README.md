@@ -8,6 +8,19 @@ Luk RocLight, åbn MSI-filen, og vælg **Install**. Åbn RocLight fra Start-menu
 
 Se [alle udgivelser](https://github.com/Mugge66/RocLight/releases). Fra version 2.31.0 åbner F1 vejledningen i RocLight.
 
+## Nyt i [RocLight 3.16.2](https://github.com/Mugge66/RocLight/releases/tag/v3.16.2)
+
+RocLight kan nu hjælpe dig fra valg af tog til en færdig køreplan i Rocrail. Du kan også følge tog på anlægskortet, se flere stationstavler samtidig og bruge målte køretider i planlægningen.
+
+1. **Åbn Assistent → Ruter og køreplaner** (Assistant → Routes and timetables). Vælg et tog, og kontrollér startblokken. Assistenten fra 3.16.0 hjælper også med forbindelse, perroner, trafikgrupper, stationstavler og fejlfinding.
+2. **Vælg destination og tilladte spor.** I 3.16.2 kan du gemme et sporvalg pr. tog i Quick start. Valget gælder også gennemkørsel. Hvis fx spor 1 og 2 er tilladt, og spor 1 er optaget, kan RocLight vælge spor 2, hvis det er ledigt og passer til ruten.
+3. **Vælg ophold.** Fra 3.16.1 kan du sætte flueben ved hvert ønsket stop og angive tiden i modelminutter. Uden flueben planlægges gennemkørsel. Kontrollér de genberegnede tider.
+4. **Gem lokalt og gennemgå planen**, før du eventuelt overfører den til Rocrail. Overførsel starter ikke toget.
+
+RocLight bruger eksisterende lokaliteter og togveje i Rocrail. Sporvalget sker ved planlægningen. Den gemte køreplan har faste blokke, og Rocrail håndterer reservationer. Hvis et spor senere bliver optaget, skifter den gemte plan ikke automatisk perron.
+
+[Se trin for trin på hjemmesiden](https://mugge66.github.io/RocLight/#planningGuide)
+
 ## Tidligere versioner
 
 ### Nyt i 2.20.0

@@ -30,6 +30,11 @@ function guide(){
   const order=make(panel,"ol");
   steps.forEach(k=>make(order,"li",t(k)));
   panel.open=previous[j]??false;
+  if(title==="planningTitle"){
+   panel.id="planningGuide";
+   if(location.hash==="#planningGuide")panel.open=true;
+   byId("planningLink").onclick=()=>{panel.open=true;};
+  }
   if(title==="monitorTitle"){
    panel.id="monitorGuide";
    if(location.hash==="#monitorGuide")panel.open=true;
@@ -40,7 +45,7 @@ function guide(){
 const codes=["en","de","fr","da","sv","nl","nl-BE"];
 const picker=byId("lang");
 let language=0;
-let releases=Object.keys(words).filter(k=>/^v\d+\.\d+\.\d+$/.test(k));
+let releases=Object.keys(words).filter(k=>/^v\d+\.\d+\.\d+$/.test(k)).sort((a,b)=>b.localeCompare(a,"en",{numeric:true}));
 function tr(key){return words[key][language]||words[key][5];}
 function photoPath(btn){
  return (language===3?"":codes[language]+"/")+btn.dataset.photo+".png";
