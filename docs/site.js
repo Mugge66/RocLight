@@ -30,6 +30,11 @@ function guide(){
   const order=make(panel,"ol");
   steps.forEach(k=>make(order,"li",t(k)));
   panel.open=previous[j]??false;
+  if(title==="monitorTitle"){
+   panel.id="monitorGuide";
+   if(location.hash==="#monitorGuide")panel.open=true;
+   byId("monitorLink").onclick=()=>{panel.open=true;};
+  }
  });
 }
 const codes=["en","de","fr","da","sv","nl","nl-BE"];
